@@ -70,4 +70,4 @@
 
 ## 7. Files in This Folder
 * `README.md` — Case study documentation.
-* `report/` — Contours, line/point plots, residuals, and mesh adaption figures.
+* `Ansys_Fluent_Diamond_Foil_Simulation_Report` — Contours, line/point plots, residuals, and mesh adaption figures.
