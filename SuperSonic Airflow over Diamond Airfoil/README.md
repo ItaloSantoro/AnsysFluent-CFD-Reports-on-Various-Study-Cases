@@ -28,11 +28,11 @@
 ## 3. Numerical Setup and Boundary Conditions
 | Parameter | Setting | Notes / Rationale |
 | :--- | :--- | :--- |
-| **Solver** | Density-Based, Steady, 2D Planar | Suitable for compressible supersonic flows with shock waves |
+| **Solver** | Density-Based, Steady, 2D Planar 
 | **Turbulence Model** | $k$-$\omega$ family| Second Order Upwind for turbulent kinetic energy & specific dissipation rate |
-| **Thermal / Species Model** | Energy enabled; Density = `ideal-gas`; Viscosity = `Sutherland` | Captures compressibility and temperature-dependent viscosity |
-| **Boundary Conditions** | **Airfoil:** `no-slip` wall<br>**Farfield:** `pressure-far-field` with Gauge Pressure = `50000 Pa`, Mach Number = `2`, Temperature = `150 K`, Turbulent Intensity = `1%`, Turbulent Viscosity Ratio = `2` | Supersonic farfield conditions matching problem specification |
-| **Discretization & Convergence** | Second Order Upwind schemes; High Order Term Relaxation & Convergence Acceleration for Stretched Meshes enabled; Hybrid + FMG initialization (`fmg-initialization`) | Monitored scaled residuals during iteration run |
+| **Thermal / Species Model** | Energy enabled; Density = `ideal-gas`; Viscosity = `Sutherland` 
+| **Boundary Conditions** | **Airfoil:** `no-slip` wall<br>**Farfield:** `pressure-far-field` with Gauge Pressure = `50000 Pa`, Mach Number = `2`, Temperature = `150 K`, Turbulent Intensity = `1%`, Turbulent Viscosity Ratio = `2` 
+| **Discretization & Convergence** | Second Order Upwind schemes; High Order Term Relaxation & Convergence Acceleration for Stretched Meshes enabled; Hybrid + FMG initialization (`fmg-initialization`)
 
 ---
 
