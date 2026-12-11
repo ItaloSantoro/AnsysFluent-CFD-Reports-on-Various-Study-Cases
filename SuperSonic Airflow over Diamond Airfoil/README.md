@@ -1,11 +1,11 @@
 # Supersonic Flow Over a Diamond-Shaped Airfoil (2D Ansys Fluent)
 
-> **2-Line Summary:** Steady-state 2D supersonic flow simulation at $\text{Mach} = 2$ over a diamond-shaped airfoil using Ansys Fluent (Density-Based solver, ideal gas, Sutherland viscosity) with pressure-gradient grid adaption to capture shock waves and compare pressure drag and Mach number against shock-expansion theory.
+> **2-Line Summary:** Steady-state 2D supersonic flow simulation at Mach = 2 over a diamond-shaped airfoil using Ansys Fluent (Density-Based solver, ideal gas, Sutherland viscosity) with pressure-gradient grid adaption to capture shock waves and compare pressure drag and Mach number against shock-expansion theory.
 
 ---
 
 ## 1. Objective and Physical Context
-* **Problem:** Analyze 2D supersonic flow ($\text{Mach} = 2$) around a diamond-shaped airfoil, capturing shock/expansion waves via grid adaption and evaluating static pressure, Mach number distributions, and pressure drag.
+* **Problem:** Analyze 2D supersonic flow Mach = 2 around a diamond-shaped airfoil, capturing shock/expansion waves via grid adaption and evaluating static pressure, Mach number distributions, and pressure drag.
 * **Engineering Relevance:** Supersonic airfoils and diamond-like cross sections are classical testbeds for compressible aerodynamics, wave drag, and shock-expansion theory before moving to complex high-speed configurations.
 * **Key Assumptions:**
   * Steady-state 2D planar flow.
@@ -29,7 +29,7 @@
 | Parameter | Setting | Notes / Rationale |
 | :--- | :--- | :--- |
 | **Solver** | Density-Based, Steady, 2D Planar 
-| **Turbulence Model** | $k$-$\omega$ family| Second Order Upwind for turbulent kinetic energy & specific dissipation rate |
+| **Turbulence Model** | SST k-omega family| Second Order Upwind for turbulent kinetic energy & specific dissipation rate |
 | **Thermal / Species Model** | Energy enabled; Density = `ideal-gas`; Viscosity = `Sutherland` 
 | **Boundary Conditions** | **Airfoil:** `no-slip` wall<br>**Farfield:** `pressure-far-field` with Gauge Pressure = `50000 Pa`, Mach Number = `2`, Temperature = `150 K`, Turbulent Intensity = `1%`, Turbulent Viscosity Ratio = `2` 
 | **Discretization & Convergence** | Second Order Upwind schemes; High Order Term Relaxation & Convergence Acceleration for Stretched Meshes enabled; Hybrid + FMG initialization (`fmg-initialization`)
