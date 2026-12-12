@@ -73,4 +73,4 @@
 
 ## 7. Files in This Folder
 * `README.md` — Case study documentation.
-* `report/` — Contours, velocity vectors, residuals, and force plots.
+* `Ansys_Fluent_Simulation_Report_Spoiler.pdf` — Contours, velocity vectors, residuals, and force plots.
