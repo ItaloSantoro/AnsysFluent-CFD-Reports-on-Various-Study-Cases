@@ -1,6 +1,6 @@
 # 3D Periodic MRF Hydrodynamic Analysis of a Tractor Marine Propeller / Water Fan (Ansys Fluent)
 
-> **2-Line Summary:** Steady-state 3D incompressible RANS simulation of a single-blade periodic sector of a tractor water propeller/fan at $V_{\infty} = 30\text{ m/s}$ and $\omega = -523\text{ rad/s}$ ($\approx 4994\text{ RPM}$) using Ansys Fluent (Pressure-Based Coupled solver, SST $k$-$\omega$, MRF, and rotationally periodic boundaries) to evaluate per-blade thrust, torque, and hub/blade relative flow behavior.
+> **2-Line Summary:** Steady-state 3D incompressible RANS simulation of a single-blade periodic sector of a tractor water propeller/fan at $V_{\infty} = 30\text{ m/s}$ and $\omega = -523\text{ rad/s}$ ($\approx 5000\text{ RPM}$) using Ansys Fluent (Pressure-Based Coupled solver, SST $k$-$\omega$, MRF, and rotationally periodic boundaries) to evaluate per-blade thrust, torque, and hub/blade relative flow behavior.
 
 ---
 
