@@ -53,7 +53,6 @@
   | :--- | :---: | :--- |
   | **Axial Thrust (`fan-trust`)** | `-1398.12 N` | Negative sign indicates tractor thrust pulling along $-x$ (upstream) |
   | **Shaft Torque (`fan-moment`)** | `18.11 N·m` | Torque about the $x$-axis per blade passage |
-  | **Shaft Power ($P = |\omega \cdot M|$)** | `~9.47 kW` | Mechanical power absorbed per blade ($523\text{ rad/s} \times 18.11\text{ N·m}$) |
   | **Max Relative Velocity** | `67.8 m/s` | Observed near the outer blade span / tip region in the rotating frame |
   | **Net Mass Flow Imbalance** | `-3.90e-05 kg/s` | Confirms mass conservation across the periodic domain |
 
