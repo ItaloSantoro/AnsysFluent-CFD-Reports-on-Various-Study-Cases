@@ -55,7 +55,6 @@
   * Static pressure and Mach number contours before and after grid adaption.
   * Pressure drag computed via the `Forces` report in the `Results` tab.
 
-![Main flow field and wall distribution](images/results_summary.png)
 
 * **Key Findings:**
   1. **Shock & Expansion Structure:** The leading-edge oblique shock compresses the freestream ($\text{Mach} = 2$, $p_{\text{gauge}} = 50000\text{ Pa}$) down to $\text{Mach} \approx 1.8168418$ on the forward wedge, before expanding across the shoulder to $\text{Mach} \approx 2.177526$ on the aft wedge.
